@@ -18,6 +18,8 @@ Choose a **Playtest** archive under Assets. GitHub’s automatic source archives
 
 Windows builds are unsigned. macOS builds are ad-hoc signed and unnotarized. If your computer blocks the app, keep its protections on and report the exact message. Linux needs X11 or XWayland, graphics drivers and `pacat` for audio. The game uses Vulkan with an OpenGL fallback.
 
+[Everything new and improved in PT3](CHANGELOG.md)
+
 ## What to try
 
 - **Campaign** includes 49 levels and three chapter exams, from *First Light* through *Paint by Gates*. Try *Two Coins* and see if you can get both outputs right on all four input combinations.
