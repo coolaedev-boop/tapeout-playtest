@@ -1,6 +1,6 @@
 # Tapeout Playtest 3
 
-[**Download PT3 for Windows, macOS or Linux**](https://github.com/coolaedev-boop/tapeout-playtest/releases/tag/PT3-20261230.1) · Build `20261230.1` · December 30, 2026
+[**Download PT3 for Windows, macOS or Linux**](https://github.com/coolaedev-boop/tapeout-playtest/releases/tag/PT3-20261230.2) · Build `20261230.2` · December 30, 2026
 
 Start with a switch and a lamp. Connect them with tape, turn tape into logic gates, then put those gates to work in a calculator, a beat machine and a display.
 
@@ -14,11 +14,15 @@ Start with a switch and a lamp. Connect them with tape, turn tape into logic gat
 | Apple Silicon Mac | `osx-arm64.zip` | Open `Tapeout Playtest.app` |
 | Linux x86-64 | `linux-x64.tar.gz` | Run `./Tapeout` from the extracted folder |
 
-Choose a **Playtest** archive under Assets. GitHub’s automatic source archives contain this page and images only. Compare your download with [SHA256SUMS.txt](https://github.com/coolaedev-boop/tapeout-playtest/releases/download/PT3-20261230.1/SHA256SUMS.txt). Keep the extracted files together. The game includes its runtime, audio and manual.
+Choose a **Playtest** archive under Assets. GitHub’s automatic source archives contain this page and images only. Compare your download with [SHA256SUMS.txt](https://github.com/coolaedev-boop/tapeout-playtest/releases/download/PT3-20261230.2/SHA256SUMS.txt). Keep the extracted files together. The game includes its runtime, audio and manual.
 
 Windows builds are unsigned. macOS builds are ad-hoc signed and unnotarized. If your computer blocks the app, keep its protections on and report the exact message. Linux needs X11 or XWayland, graphics drivers and `pacat` for audio. The game uses Vulkan with an OpenGL fallback.
 
 [Everything new and improved in PT3](CHANGELOG.md)
+
+## Diagonal tape in build 20261230.2
+
+Drag Signal or Ribbon to draw one straight strip at any angle. Press **A** to switch to square bends and **T** during a drag to flip the corner. Press **A** again for free angles. Your existing boards keep their shapes.
 
 ## What to try
 

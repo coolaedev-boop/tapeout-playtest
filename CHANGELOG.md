@@ -1,6 +1,6 @@
 # Playtest 3 · Everything new and improved
 
-**December 30, 2026** · [Download the Playtest edition](https://github.com/coolaedev-boop/tapeout-playtest/releases/tag/PT3-20261230.1)
+**December 30, 2026** · [Download the Playtest edition](https://github.com/coolaedev-boop/tapeout-playtest/releases/tag/PT3-20261230.2)
 
 ## A new route through the campaign
 
@@ -17,7 +17,7 @@ You can take three chapter exams. **Test out** now gives you the pins and earned
 
 ## Build, move and paint
 
-- **Lay tape** with square bends. Press **T** while dragging to flip a bend, **A** for free angles and right-click or press **Esc** to back up a corner. **F** fits the board.
+- **Updated in 20261230.2** — Signal and Ribbon now follow your drag directly, including diagonals. Press **A** to toggle square bends and **T** while dragging to flip a bend. Right-click or press **Esc** to back up a corner. **F** fits the board.
 - **Draw 2–16 lanes** with adjustable spacing, wire rows of pins and select a whole signal. Move or copy a block with a preview, turn or mirror it, then stamp more copies.
 - **Move a chip** and attached tape follows it around other parts. Ribbons swing and settle. Reduced motion makes them settle immediately. One undo restores the move.
 - **Paint tape, ribbons or a whole signal.** Press **B** for the brush, **C** for the color wheel, **I** to sample and **X** for the previous color. Hold **Shift** or the left bumper to follow a signal. Undo takes back a whole stroke.
